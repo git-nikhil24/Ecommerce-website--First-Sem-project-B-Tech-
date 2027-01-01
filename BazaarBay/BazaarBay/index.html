@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BazaarBay | Online Shopping</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#">Bazaar<span>Bay</span></a>
+  <div class="search"><input type="search" placeholder="Search for products, brands and more"><button>🔍</button></div>
+  <nav><a href="#login">Login</a><a href="#deals">Deals</a><a href="#help">Help</a></nav>
+</header>
+<div class="ticker"><p>⚡ Free delivery above ₹499 &nbsp; 🎉 New year sale is live &nbsp; 💳 10% off on UPI &nbsp; 🎒 Student combos added today</p></div>
+<div class="cats"><a href="#deals"><img src="images/phone.jpg" alt="">Mobiles</a><a href="#deals"><img src="images/laptop.avif" alt="">Laptops</a><a href="#deals"><img src="images/fashion2.webp" alt="">Fashion</a><a href="#deals"><img src="images/decor.webp" alt="">Home</a><a href="#deals"><img src="images/books.jpg" alt="">Books</a><a href="#deals"><img src="images/bags.avif" alt="">Bags</a></div>
+<section class="slider"><div class="track"><div class="slide s1"><div><h2>Big Campus Sale</h2><p>Laptops from ₹38,990 for your first semester</p><a class="btn" href="#deals">Shop now</a></div><img src="images/student-laptop.svg" alt=""></div><div class="slide s2"><div><h2>Fashion Fiesta</h2><p>Fresh styles starting at ₹399</p><a class="btn" href="#deals">Shop now</a></div><img src="images/running-shoes.svg" alt=""></div><div class="slide s3"><div><h2>Gadget Days</h2><p>Headphones and watches at half price</p><a class="btn" href="#deals">Shop now</a></div><img src="images/wireless-headphones.svg" alt=""></div></div><div class="dots"><i></i><i></i><i></i></div></section>
+<main id="deals">
+  <h2>Deals of the day</h2>
+  <input type="radio" name="f" id="all" checked><label for="all">All</label><input type="radio" name="f" id="fe" ><label for="fe">Electronics</label><input type="radio" name="f" id="ff" ><label for="ff">Fashion</label><input type="radio" name="f" id="fh" ><label for="fh">Home</label><input type="radio" name="f" id="fs" ><label for="fs">Study</label>
+  <div class="grid">
+<article class="card elec">
+  <span class="tag">50% off</span>
+  <div class="pic"><img src="images/wireless-headphones.svg" alt="Wireless Headphones"></div>
+  <h3>Wireless Headphones</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹1,499</b> <s>₹2,999</s></p>
+  <input type="checkbox" id="p1" class="pick">
+  <label for="p1" class="btn add"></label>
+</article>
+<article class="card elec">
+  <span class="tag">24% off</span>
+  <div class="pic"><img src="images/smartphone-5g.svg" alt="Smartphone 5G"></div>
+  <h3>Smartphone 5G</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹12,999</b> <s>₹16,999</s></p>
+  <input type="checkbox" id="p2" class="pick">
+  <label for="p2" class="btn add"></label>
+</article>
+<article class="card elec">
+  <span class="tag">15% off</span>
+  <div class="pic"><img src="images/student-laptop.svg" alt="Student Laptop"></div>
+  <h3>Student Laptop</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹38,990</b> <s>₹45,990</s></p>
+  <input type="checkbox" id="p3" class="pick">
+  <label for="p3" class="btn add"></label>
+</article>
+<article class="card elec">
+  <span class="tag">56% off</span>
+  <div class="pic"><img src="images/smart-watch.svg" alt="Smart Watch"></div>
+  <h3>Smart Watch</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹2,199</b> <s>₹4,999</s></p>
+  <input type="checkbox" id="p4" class="pick">
+  <label for="p4" class="btn add"></label>
+</article>
+<article class="card fash">
+  <span class="tag">56% off</span>
+  <div class="pic"><img src="images/cotton-t-shirt.svg" alt="Cotton T-Shirt"></div>
+  <h3>Cotton T-Shirt</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹399</b> <s>₹899</s></p>
+  <input type="checkbox" id="p5" class="pick">
+  <label for="p5" class="btn add"></label>
+</article>
+<article class="card fash">
+  <span class="tag">48% off</span>
+  <div class="pic"><img src="images/running-shoes.svg" alt="Running Shoes"></div>
+  <h3>Running Shoes</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹1,299</b> <s>₹2,499</s></p>
+  <input type="checkbox" id="p6" class="pick">
+  <label for="p6" class="btn add"></label>
+</article>
+<article class="card fash">
+  <span class="tag">50% off</span>
+  <div class="pic"><img src="images/college-backpack.svg" alt="College Backpack"></div>
+  <h3>College Backpack</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹899</b> <s>₹1,799</s></p>
+  <input type="checkbox" id="p7" class="pick">
+  <label for="p7" class="btn add"></label>
+</article>
+<article class="card fash">
+  <span class="tag">58% off</span>
+  <div class="pic"><img src="images/sunglasses.svg" alt="Sunglasses"></div>
+  <h3>Sunglasses</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹549</b> <s>₹1,299</s></p>
+  <input type="checkbox" id="p8" class="pick">
+  <label for="p8" class="btn add"></label>
+</article>
+<article class="card home">
+  <span class="tag">42% off</span>
+  <div class="pic"><img src="images/table-lamp.svg" alt="Table Lamp"></div>
+  <h3>Table Lamp</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹699</b> <s>₹1,199</s></p>
+  <input type="checkbox" id="p9" class="pick">
+  <label for="p9" class="btn add"></label>
+</article>
+<article class="card home">
+  <span class="tag">50% off</span>
+  <div class="pic"><img src="images/coffee-mug.svg" alt="Coffee Mug"></div>
+  <h3>Coffee Mug</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹249</b> <s>₹499</s></p>
+  <input type="checkbox" id="p10" class="pick">
+  <label for="p10" class="btn add"></label>
+</article>
+<article class="card study">
+  <span class="tag">27% off</span>
+  <div class="pic"><img src="images/engineering-books.svg" alt="Engineering Books"></div>
+  <h3>Engineering Books</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹799</b> <s>₹1,100</s></p>
+  <input type="checkbox" id="p11" class="pick">
+  <label for="p11" class="btn add"></label>
+</article>
+<article class="card study">
+  <span class="tag">32% off</span>
+  <div class="pic"><img src="images/scientific-calculator.svg" alt="Scientific Calculator"></div>
+  <h3>Scientific Calculator</h3>
+  <p class="stars">★★★★<span>★</span></p>
+  <p><b>₹649</b> <s>₹950</s></p>
+  <input type="checkbox" id="p12" class="pick">
+  <label for="p12" class="btn add"></label>
+</article>
+  </div>
+  <div class="cart">🛒 Cart </div>
+</main>
+<footer id="help">
+  <div><h4>About</h4><p>BazaarBay is a first semester B.Tech CSE project.</p></div>
+  <div><h4>Help</h4><p>Payments<br>Shipping<br>Returns</p></div>
+  <div><h4>Contact</h4><p>help@bazaarbay.example</p></div>
+</footer>
+<div id="login" class="modal"><div><a href="#" aria-label="Close">✕</a><h2>Welcome back</h2><input type="email" placeholder="Email"><input type="password" placeholder="Password"><a class="btn" href="#">Login</a></div></div>
+</body>
+</html>
